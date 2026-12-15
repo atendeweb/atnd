@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos · Shopee · IA Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0a0f;
+      --surface: #13131a;
+      --card: #1a1a24;
+      --border: #2a2a3a;
+      --accent: #ff3cac;
+      --accent2: #7b2ff7;
+      --accent3: #00d4ff;
+      --text: #f0f0f5;
+      --muted: #888899;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse 60% 40% at 20% 20%, rgba(123,47,247,0.15) 0%, transparent 60%),
+        radial-gradient(ellipse 50% 50% at 80% 80%, rgba(255,60,172,0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 60% 10%, rgba(0,212,255,0.08) 0%, transparent 50%);
+    }
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 60px 24px 100px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,60,172,0.12);
+      border: 1px solid rgba(255,60,172,0.3);
+      border-radius: 999px;
+      padding: 6px 16px;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.05;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #fff 0%, #ff3cac 50%, #7b2ff7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1rem;
+      font-weight: 300;
+      max-width: 480px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Abas */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 10px 28px;
+      font-size: 14px;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: 'DM Sans', sans-serif;
+      letter-spacing: 0.04em;
+      font-weight: 500;
+    }
+    .tab-btn:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+    .tab-btn.active {
+      background: rgba(255,60,172,0.15);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Contador */
+    .count {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 28px;
+    }
+    .count span {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* GALLERY — mesma proporção do banco de influencers */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 10px;
+    }
+    @media (max-width: 1200px) { .gallery { grid-template-columns: repeat(6, 1fr); } }
+    @media (max-width: 900px) { .gallery { grid-template-columns: repeat(4, 1fr); } }
+    @media (max-width: 600px) { .gallery { grid-template-columns: repeat(4, 1fr); gap: 6px; } }
+    @media (max-width: 380px) { .gallery { grid-template-columns: repeat(4, 1fr); gap: 4px; } }
+
+    /* CARD — sem texto sobreposto, apenas imagem + link */
+    .product-card {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--card);
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s, border-color 0.22s;
+      animation: fadeUp 0.3s ease both;
+      display: block;
+      text-decoration: none;
+    }
+    .product-card:hover {
+      transform: translateY(-4px) scale(1.03);
+      box-shadow: 0 12px 40px rgba(255,60,172,0.25);
+      border-color: rgba(255,60,172,0.5);
+      z-index: 10;
+    }
+    .product-card-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 11px;
+      overflow: hidden;
+      position: relative;
+    }
+    .product-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s;
+    }
+    .product-card:hover .product-photo {
+      transform: scale(1.06);
+    }
+
+    /* Placeholder caso a imagem falhe */
+    .product-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 28px;
+      gap: 6px;
+      background: var(--card);
+    }
+    .product-placeholder span {
+      font-size: 10px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 0 4px;
+    }
+
+    /* Estado vazio */
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .empty-icon { font-size: 48px; margin-bottom: 16px; }
+    .empty-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 20px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .empty-desc {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">✦ IA Influencer Studio</div>
+      <h1>Catálogo<br>Shopee</h1>
+      <p class="subtitle">Clique em qualquer produto para abrir diretamente na Shopee.</p>
+    </header>
+
+    <!-- Abas -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="produtos" onclick="setTab(this)">🛍️ Produtos</button>
+      <button class="tab-btn" data-tab="influencers" onclick="setTab(this)">👤 Influencers</button>
+    </div>
+
+    <div class="count">Mostrando <span id="visibleCount">0</span> produtos</div>
+
+    <!-- Galeria de produtos -->
+    <div class="gallery" id="gallery"></div>
+  </div>
+
+  <script>
+    // ── Dados dos produtos da Shopee ────────────────────────────────────────────
+    const PRODUCTS = [
+      
+    {
+        url: "",
+        img: "Jack/avatar.jpg"
+      },
+{
+        url: "https://shopee.com.br/Conjunto-Fitness-Feminino-Top-com-Bojo-e-Short-C%C3%B3s-Alto-com-Bolso-Poliamida-Academia-Resenha-Sport-i.1675689962.43284919463",
+        img: "https://down-br.img.susercontent.com/file/br-11134207-820la-mtv4mssmcmpub9@resize_w450_nl.webp"
+      },
+      {
+        url: "https://shopee.com.br/Conjunto-Fitness-Feminino-Yoga-Top-Frente-%C3%9Anica-Shorts-Modelador-Cintura-Alta-com-Bolso-Fit-Power-P-ao-GG-academia-i.904620355.50167601809",
+        img: "https://down-br.img.susercontent.com/file/br-11134207-820l7-mtse7jnfyznn88@resize_w450_nl.webp"
+      },
+      {
+        url: "https://shopee.com.br/Kit-Conjunto-Fitness-Feminino-Roupa-Academia-Top-Short-Camiseta-Blusa-Feminina-Academia-Dry-fit-BRINDE-i.678838168.23092959008",
+        img: "https://down-br.img.susercontent.com/file/br-11134207-820l7-mvdc06qlnjlu2d@resize_w450_nl.webp"
+      },
+      {
+        url: "https://shopee.com.br/Conjunto-de-Academia-Feminino-Top-e-Short-Look-Academia-Feminino-Fitness-Cintura-Alta-i.1129144732.45118682968",
+        img: "https://down-br.img.susercontent.com/file/br-11134207-820m8-mtsantk3avb660@resize_w450_nl.webp"
+      },
+      {
+        url: "https://shopee.com.br/Kit-2-Conjuntos-Feminino-Academia-Zero-Transpar%C3%AAncia-Top-e-Legging-AVA-Fitness-Originals-i.1024306960.23994426953",
+        img: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mf1q3mj87zly26.webp"
+      },
+      {
+        url: "https://shopee.com.br/Conjunto-Fitness-Element-academia-short-e-top-poliamida-zero-transparencia-bojo-removivel-feminina-i.508196820.23393516729",
+        img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m3b1friynewl6e.webp"
+      },
+      {
+        url: "https://shopee.com.br/Conjunto-Fitness-Feminino-Short-e-Top-Nadador-Duo-Brown-Marrom-Rose-Esportivo-Roupa-Academia-Treino-Corrida-Cintura-Alta-i.1226259702.23194343455",
+        img: "https://down-br.img.susercontent.com/file/sg-11134201-7rdxy-mdtk1mhjq3gc3d"
+      },
+      {
+        url: "https://shopee.com.br/Conjunto-Academia-Top-e-Short-Feminino-Fitness-Zero-Transpar%C3%AAncia-i.444386943.23893774327",
+        img: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mez4amn2fnr8e4"
+      },
+      {
+        url: "https://shopee.com.br/DIASP-Conjunto-Fitness-Top-Forrado-Short-Roupa-De-Academia-Canelado-TOP-forrado-BASIC-SLIM-brilho-3d-i.303799688.23993545654",
+        img: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m36ep2gas8qgfa"
+      },
+      {
+        url: "https://shopee.com.br/Conjunto-Short-Top-Roupa-De-Academia-Fitness-Feminina-i.413127314.10338243888",
+        img: "https://down-br.img.susercontent.com/file/br-11134207-820li-mnen9gjz0tfl5f"
+      }
+    ];
+
+    // ── Elementos do DOM ────────────────────────────────────────────────────────
+    const gallery = document.getElementById('gallery');
+    const visibleCount = document.getElementById('visibleCount');
+
+    // ── Renderização da galeria de produtos ─────────────────────────────────────
+    function renderProducts() {
+      gallery.innerHTML = '';
+      visibleCount.textContent = PRODUCTS.length;
+
+      if (PRODUCTS.length === 0) {
+        gallery.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">🛍️</div>
+            <div class="empty-title">Nenhum produto encontrado</div>
+            <div class="empty-desc">Adicione links de produtos da Shopee para exibi-los aqui.</div>
+          </div>
+        `;
+        return;
+      }
+
+      PRODUCTS.forEach((prod, index) => {
+        const card = document.createElement('a');
+        card.className = 'product-card';
+        card.href = prod.url;
+        card.target = '_blank';
+        card.rel = 'noopener noreferrer';
+        card.style.animationDelay = `${index * 0.02}s`;
+
+        const inner = document.createElement('div');
+        inner.className = 'product-card-inner';
+
+        const img = document.createElement('img');
+        img.className = 'product-photo';
+        img.src = prod.img;
+        img.alt = 'Produto Shopee';
+        img.loading = 'lazy';
+
+        // Fallback caso a imagem não carregue
+        img.onerror = function () {
+          const placeholder = document.createElement('div');
+          placeholder.className = 'product-placeholder';
+          placeholder.innerHTML = '🛍️<span>Imagem indisponível</span>';
+          inner.replaceChild(placeholder, img);
+        };
+
+        inner.appendChild(img);
+        card.appendChild(inner);
+        gallery.appendChild(card);
+      });
+    }
+
+    // ── Controle de abas (apenas visual, produtos é a aba ativa) ───────────────
+    function setTab(btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      // Se quiser alternar entre Influencers e Produtos, pode adicionar lógica aqui
+      // Por enquanto, apenas a aba Produtos está implementada com os dados fornecidos.
+    }
+
+    // ── Inicialização ───────────────────────────────────────────────────────────
+    renderProducts();
+  </script>
+</body>
+</html>
