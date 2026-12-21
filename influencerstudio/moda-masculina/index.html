@@ -13,7 +13,7 @@ fetch('produtos.json?v='+Date.now()).then(r=>r.json()).then(items=>{
   <video src="${p.video}" poster="${p.foto}" controls playsinline preload="metadata"></video>
   <div class="body">
    <div class="titulo" title="Copiar título" onclick="copy(${JSON.stringify(p.titulo)})">${p.titulo}</div>
-   ${p.produtos.map(x=>`<div class="prod"><button class="btn primary" onclick="copy('${x.link}')">Copiar link · ${x.nome}</button></div>`).join('')}
+   ${p.produtos.map(x=>`<div class="prod"><a class="btn primary" href="${x.link}" target="_blank" rel="noopener">Acessar na Shopee · ${x.nome}</a><button class="btn" onclick="copy('${x.link}')">Copiar link · ${x.nome}</button></div>`).join('')}
    <a class="btn" href="${p.foto}" download>Baixar foto</a>
    <a class="btn" href="${p.video}" download>Baixar vídeo vertical</a>
    <button class="btn" onclick="copy(document.getElementById('txt${i}').innerText)">Copiar legenda</button>
