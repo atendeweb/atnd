@@ -8,7 +8,17 @@
 const toast=()=>{const t=document.getElementById('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1500)};
 const copy=async s=>{await navigator.clipboard.writeText(s);toast()};
 let ITEMS=[];
-function gerarLegenda(i){const p=ITEMS[i];const nomes=p.produtos.map(x=>x.nome);const cores=p.produtos.flatMap(x=>x.cores||[]);
+function gerarLegenda(i){const p=ITEMS[i];const nomes=p.produtos.map(x=>x.nome);
+ const modelos=[];
+ if(nomes.length>1)modelos.push(`${nomes[0]} ou ${nomes[1].toLowerCase()}? Qual gostaram mais? 👀`);
+ if(nomes.length>1)modelos.push(`Acham que combina ${nomes[0].toLowerCase()} com ${nomes[1].toLowerCase()}? 🤔`);
+ const comCores=p.produtos.filter(x=>(x.cores||[]).length>2);
+ if(comCores.length){const prod=comCores[Math.floor(Math.random()*comCores.length)];
+  const cores=[...prod.cores].sort(()=>Math.random()-0.5).slice(0,3);
+  modelos.push(`Qual cor mais bonita do ${prod.nome.toLowerCase()}? ${cores.join(', ')}? 🎨`);}
+ modelos.push(`Esse look tá aprovado ou trocariam alguma peça? Comenta aí 👇`,`De 0 a 10, quanto vale esse look? 🔥`,`Usariam esse look no rolê? Sim ou não? 👀`,`Qual peça chamou mais atenção? Comenta 👇`);
+ const legenda=modelos[Math.floor(Math.random()*modelos.length)];
+ document.getElementById('txt'+i).innerText=legenda; copy(legenda);}
  const modelos=[];
  if(nomes.length>1)modelos.push(`O ${nomes[0].toLowerCase()} ou o ${nomes[1].toLowerCase()}? Qual gostaram mais? 👀`);
  if(nomes.length>1)modelos.push(`Acham que combina ${nomes[0].toLowerCase()} com ${nomes[1].toLowerCase()}? 🤔`);
