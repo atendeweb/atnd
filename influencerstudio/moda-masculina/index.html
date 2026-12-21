@@ -19,13 +19,6 @@ function gerarLegenda(i){const p=ITEMS[i];const nomes=p.produtos.map(x=>x.nome);
  modelos.push(`Esse look tá aprovado ou trocariam alguma peça? Comenta aí 👇`,`De 0 a 10, quanto vale esse look? 🔥`,`Usariam esse look no rolê? Sim ou não? 👀`,`Qual peça chamou mais atenção? Comenta 👇`);
  const legenda=modelos[Math.floor(Math.random()*modelos.length)];
  document.getElementById('txt'+i).innerText=legenda; copy(legenda);}
- const modelos=[];
- if(nomes.length>1)modelos.push(`O ${nomes[0].toLowerCase()} ou o ${nomes[1].toLowerCase()}? Qual gostaram mais? 👀`);
- if(nomes.length>1)modelos.push(`Acham que combina ${nomes[0].toLowerCase()} com ${nomes[1].toLowerCase()}? 🤔`);
- if(cores.length>2)modelos.push(`Qual cor mais bonita? ${cores.slice(0,3).join(', ')}? 🎨`);
- modelos.push(`Esse look tá aprovado ou trocariam alguma peça? Comenta aí 👇`,`De 0 a 10, quanto vale esse look? 🔥`,`Usariam esse look no rolê? Sim ou não? 👀`,`Qual peça chamou mais atenção? Comenta 👇`);
- const legenda=modelos[Math.floor(Math.random()*modelos.length)];
- document.getElementById('txt'+i).innerText=legenda; copy(legenda);}
 fetch('produtos.json?v='+Date.now()).then(r=>r.json()).then(items=>{ITEMS=items;
  document.getElementById('gallery').innerHTML=items.map((p,i)=>`
  <article class="card">
