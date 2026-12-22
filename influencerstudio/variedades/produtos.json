@@ -26,7 +26,41 @@
         "video_preview": "https://drive.google.com/file/d/1mUGYQVCJv3xp3hLRtKhHRQtPXSm6eXn_/view"
       }
     ],
-    "data_hora": "2026-12-22 16:08"
+    "data_hora": "2026-12-22 16:08",
+    "midias": [
+      {
+        "nome": "Vídeo final vertical",
+        "tipo": "video",
+        "data_hora": "2026-12-22 16:10",
+        "download": "https://drive.google.com/uc?export=download&id=1JIOLlOQ6BqjnpUHNtHtPcuqYpzc6NIL5",
+        "preview": "https://drive.google.com/file/d/1JIOLlOQ6BqjnpUHNtHtPcuqYpzc6NIL5/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1JIOLlOQ6BqjnpUHNtHtPcuqYpzc6NIL5&sz=w1080"
+      },
+      {
+        "nome": "Vídeo demonstrando",
+        "tipo": "video",
+        "data_hora": "2026-12-22 16:10",
+        "download": "https://drive.google.com/uc?export=download&id=1mUGYQVCJv3xp3hLRtKhHRQtPXSm6eXn_",
+        "preview": "https://drive.google.com/file/d/1mUGYQVCJv3xp3hLRtKhHRQtPXSm6eXn_/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1mUGYQVCJv3xp3hLRtKhHRQtPXSm6eXn_&sz=w1080"
+      },
+      {
+        "nome": "Vídeo falando",
+        "tipo": "video",
+        "data_hora": "2026-12-22 16:09",
+        "download": "https://drive.google.com/uc?export=download&id=17fM_34gLJahN_4Fz7z70W9jRAEnl53W7",
+        "preview": "https://drive.google.com/file/d/17fM_34gLJahN_4Fz7z70W9jRAEnl53W7/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=17fM_34gLJahN_4Fz7z70W9jRAEnl53W7&sz=w1080"
+      },
+      {
+        "nome": "Cena aprovada (foto)",
+        "tipo": "imagem",
+        "data_hora": "2026-12-22 16:09",
+        "download": "https://drive.google.com/uc?export=download&id=1EbjcqHV4GEAcEv8AV0gVUGGhJaFZoSIr",
+        "preview": "https://drive.google.com/file/d/1EbjcqHV4GEAcEv8AV0gVUGGhJaFZoSIr/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1EbjcqHV4GEAcEv8AV0gVUGGhJaFZoSIr&sz=w1080"
+      }
+    ]
   },
   {
     "foto": "https://drive.google.com/thumbnail?id=1Btc0lXwm5fylA8FoRX2ffgqE9zILqo2D&sz=w1080",
@@ -43,6 +77,64 @@
     "titulo": "Copo Térmico Inox Romantic Crown com Tampa e Canudo",
     "video": "https://drive.google.com/uc?export=download&id=1ef-eWZm_MHvMjXGI_F_Rvvu20HRW3OR7",
     "video_preview": "https://drive.google.com/file/d/1ef-eWZm_MHvMjXGI_F_Rvvu20HRW3OR7/view",
-    "data_hora": "2026-12-21 15:48"
+    "data_hora": "2026-12-21 15:48",
+    "midias": [
+      {
+        "nome": "Vídeo final vertical",
+        "tipo": "video",
+        "data_hora": "2026-12-21 16:24",
+        "download": "https://drive.google.com/uc?export=download&id=1ef-eWZm_MHvMjXGI_F_Rvvu20HRW3OR7",
+        "preview": "https://drive.google.com/file/d/1ef-eWZm_MHvMjXGI_F_Rvvu20HRW3OR7/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1ef-eWZm_MHvMjXGI_F_Rvvu20HRW3OR7&sz=w1080"
+      },
+      {
+        "nome": "Vídeo cena 2 dançando",
+        "tipo": "video",
+        "data_hora": "2026-12-21 16:23",
+        "download": "https://drive.google.com/uc?export=download&id=1Hs7Wd4uBJt558qkvnIEuRX9juQ8yq6v9",
+        "preview": "https://drive.google.com/file/d/1Hs7Wd4uBJt558qkvnIEuRX9juQ8yq6v9/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1Hs7Wd4uBJt558qkvnIEuRX9juQ8yq6v9&sz=w1080"
+      },
+      {
+        "nome": "Vídeo cena 1 falando",
+        "tipo": "video",
+        "data_hora": "2026-12-21 16:22",
+        "download": "https://drive.google.com/uc?export=download&id=1zOw6IX-35gtfkvRhfif9ZpssAP5XFOED",
+        "preview": "https://drive.google.com/file/d/1zOw6IX-35gtfkvRhfif9ZpssAP5XFOED/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1zOw6IX-35gtfkvRhfif9ZpssAP5XFOED&sz=w1080"
+      },
+      {
+        "nome": "Vídeo cena 3 dançando",
+        "tipo": "video",
+        "data_hora": "2026-12-21 16:17",
+        "download": "https://drive.google.com/uc?export=download&id=1kO7okHJlaCF9DaofxiF-JsgNE5kG_N3z",
+        "preview": "https://drive.google.com/file/d/1kO7okHJlaCF9DaofxiF-JsgNE5kG_N3z/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1kO7okHJlaCF9DaofxiF-JsgNE5kG_N3z&sz=w1080"
+      },
+      {
+        "nome": "Vídeo cena 3 falando",
+        "tipo": "video",
+        "data_hora": "2026-12-21 16:03",
+        "download": "https://drive.google.com/uc?export=download&id=13_KqgFPG-MaWUwco1gf-3cinWNW6rwG5",
+        "preview": "https://drive.google.com/file/d/13_KqgFPG-MaWUwco1gf-3cinWNW6rwG5/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=13_KqgFPG-MaWUwco1gf-3cinWNW6rwG5&sz=w1080"
+      },
+      {
+        "nome": "Cena 1 (foto)",
+        "tipo": "imagem",
+        "data_hora": "2026-12-21 16:03",
+        "download": "https://drive.google.com/uc?export=download&id=1cS2XqGAIIXRb9K4Xf1xXRoniKnNA7ne9",
+        "preview": "https://drive.google.com/file/d/1cS2XqGAIIXRb9K4Xf1xXRoniKnNA7ne9/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1cS2XqGAIIXRb9K4Xf1xXRoniKnNA7ne9&sz=w1080"
+      },
+      {
+        "nome": "Cena aprovada (foto)",
+        "tipo": "imagem",
+        "data_hora": "2026-12-21 16:02",
+        "download": "https://drive.google.com/uc?export=download&id=1Btc0lXwm5fylA8FoRX2ffgqE9zILqo2D",
+        "preview": "https://drive.google.com/file/d/1Btc0lXwm5fylA8FoRX2ffgqE9zILqo2D/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1Btc0lXwm5fylA8FoRX2ffgqE9zILqo2D&sz=w1080"
+      }
+    ]
   }
 ]
