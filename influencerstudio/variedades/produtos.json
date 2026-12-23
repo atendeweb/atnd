@@ -1,5 +1,67 @@
 [
   {
+    "foto": "https://drive.google.com/thumbnail?id=1RH2hhfbLUhJsACdP6e4iwfpznj8xLSck&sz=w1080",
+    "produtos": [
+      {
+        "cores": [],
+        "link": "https://shopee.com.br/Kit-Lumin%C3%A1rias-LED-Recarreg%C3%A1veis-com-Sensor-de-Presen%C3%A7a-Magn%C3%A9tica-i.1861378266.58270545883",
+        "nome": "Kit Luminárias LED com Sensor de Presença Magnética",
+        "preco": "R$ 23,49"
+      }
+    ],
+    "slug": "larissa-kit-luminarias-led-sensor",
+    "titulo": "Kit Luminárias LED Recarregáveis com Sensor de Presença Magnética",
+    "video": "https://drive.google.com/uc?export=download&id=1DNBdI0TRp16irStk-MClBU6el9gXiYlu",
+    "video_preview": "https://drive.google.com/file/d/1DNBdI0TRp16irStk-MClBU6el9gXiYlu/view",
+    "videos": [
+      {
+        "nome": "boca fechada v3",
+        "video": "https://drive.google.com/uc?export=download&id=1DNBdI0TRp16irStk-MClBU6el9gXiYlu",
+        "video_preview": "https://drive.google.com/file/d/1DNBdI0TRp16irStk-MClBU6el9gXiYlu/view"
+      },
+      {
+        "nome": "meiga sem fala",
+        "video": "https://drive.google.com/uc?export=download&id=10ScQkSpAUcgmmZ9vCXqA4WxiCYTIPQcn",
+        "video_preview": "https://drive.google.com/file/d/10ScQkSpAUcgmmZ9vCXqA4WxiCYTIPQcn/view"
+      }
+    ],
+    "data_hora": "2026-12-23 16:40",
+    "midias": [
+      {
+        "nome": "Vídeo final boca fechada v3",
+        "tipo": "video",
+        "data_hora": "2026-12-23 16:40",
+        "download": "https://drive.google.com/uc?export=download&id=1DNBdI0TRp16irStk-MClBU6el9gXiYlu",
+        "preview": "https://drive.google.com/file/d/1DNBdI0TRp16irStk-MClBU6el9gXiYlu/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1DNBdI0TRp16irStk-MClBU6el9gXiYlu&sz=w1080"
+      },
+      {
+        "nome": "Vídeo antigo (08:43)",
+        "tipo": "video",
+        "data_hora": "2026-12-23 08:43",
+        "download": "https://drive.google.com/uc?export=download&id=1hATUdd7J830QylIpakS5SW5XxL9ompRK",
+        "preview": "https://drive.google.com/file/d/1hATUdd7J830QylIpakS5SW5XxL9ompRK/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1hATUdd7J830QylIpakS5SW5XxL9ompRK&sz=w1080"
+      },
+      {
+        "nome": "Vídeo antigo meiga (boca mexendo)",
+        "tipo": "video",
+        "data_hora": "2026-12-23 08:43",
+        "download": "https://drive.google.com/uc?export=download&id=10ScQkSpAUcgmmZ9vCXqA4WxiCYTIPQcn",
+        "preview": "https://drive.google.com/file/d/10ScQkSpAUcgmmZ9vCXqA4WxiCYTIPQcn/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=10ScQkSpAUcgmmZ9vCXqA4WxiCYTIPQcn&sz=w1080"
+      },
+      {
+        "nome": "Cena aprovada (foto)",
+        "tipo": "imagem",
+        "data_hora": "2026-12-23 08:43",
+        "download": "https://drive.google.com/uc?export=download&id=1RH2hhfbLUhJsACdP6e4iwfpznj8xLSck",
+        "preview": "https://drive.google.com/file/d/1RH2hhfbLUhJsACdP6e4iwfpznj8xLSck/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1RH2hhfbLUhJsACdP6e4iwfpznj8xLSck&sz=w1080"
+      }
+    ]
+  },
+  {
     "foto": "https://drive.google.com/thumbnail?id=1K2-NFCVU1H40XoLpyn4uCOMH9HIbbXoe&sz=w1080",
     "produtos": [
       {
@@ -11,17 +73,30 @@
     ],
     "slug": "larissa-limpador-pinceis-eletrico",
     "titulo": "Limpador Elétrico de Pincéis de Maquiagem USB",
-    "video": "https://drive.google.com/uc?export=download&id=19Sr0U4oi3HJXahIS0-mgBGxPScPpo0HV",
-    "video_preview": "https://drive.google.com/file/d/19Sr0U4oi3HJXahIS0-mgBGxPScPpo0HV/view",
+    "video": "https://drive.google.com/uc?export=download&id=1mu1r3o-LlzXmeiqiXsKefH7fueNHrHeU",
+    "video_preview": "https://drive.google.com/file/d/1mu1r3o-LlzXmeiqiXsKefH7fueNHrHeU/view",
     "videos": [
+      {
+        "nome": "boca fechada v2",
+        "video": "https://drive.google.com/uc?export=download&id=1mu1r3o-LlzXmeiqiXsKefH7fueNHrHeU",
+        "video_preview": "https://drive.google.com/file/d/1mu1r3o-LlzXmeiqiXsKefH7fueNHrHeU/view"
+      },
       {
         "nome": "sem fala",
         "video": "https://drive.google.com/uc?export=download&id=19Sr0U4oi3HJXahIS0-mgBGxPScPpo0HV",
         "video_preview": "https://drive.google.com/file/d/19Sr0U4oi3HJXahIS0-mgBGxPScPpo0HV/view"
       }
     ],
-    "data_hora": "2026-12-23 15:45",
+    "data_hora": "2026-12-23 16:38",
     "midias": [
+      {
+        "nome": "Vídeo final boca fechada v2",
+        "tipo": "video",
+        "data_hora": "2026-12-23 16:38",
+        "download": "https://drive.google.com/uc?export=download&id=1mu1r3o-LlzXmeiqiXsKefH7fueNHrHeU",
+        "preview": "https://drive.google.com/file/d/1mu1r3o-LlzXmeiqiXsKefH7fueNHrHeU/view",
+        "thumbnail": "https://drive.google.com/thumbnail?id=1mu1r3o-LlzXmeiqiXsKefH7fueNHrHeU&sz=w1080"
+      },
       {
         "nome": "Vídeo sem fala",
         "tipo": "video",
@@ -78,96 +153,6 @@
         "download": "https://drive.google.com/uc?export=download&id=1E0uD6YnMGoAKVJTlMWIG5VsP5Q01P6Vo",
         "preview": "https://drive.google.com/file/d/1E0uD6YnMGoAKVJTlMWIG5VsP5Q01P6Vo/view",
         "thumbnail": "https://drive.google.com/thumbnail?id=1E0uD6YnMGoAKVJTlMWIG5VsP5Q01P6Vo&sz=w1080"
-      }
-    ]
-  },
-  {
-    "foto": "https://drive.google.com/thumbnail?id=1Qzmbn_NE6AvarDgoOzNH1P_o8V7xsekH&sz=w1080",
-    "produtos": [
-      {
-        "cores": [],
-        "link": "https://shopee.com.br/product/1914405615/22799663589",
-        "nome": "Caixa de Pílulas 7 Dias com Alarme Temporizador Digital",
-        "preco": "R$ 49,99"
-      }
-    ],
-    "slug": "larissa-caixa-pilulas-alarme",
-    "titulo": "Caixa de Pílulas 7 Dias com Alarme Temporizador Digital",
-    "video": "https://drive.google.com/uc?export=download&id=1uSqHWH3PTFm9QyvtewN1DUkqWD6diDf3",
-    "video_preview": "https://drive.google.com/file/d/1uSqHWH3PTFm9QyvtewN1DUkqWD6diDf3/view",
-    "videos": [
-      {
-        "nome": "sem fala",
-        "video": "https://drive.google.com/uc?export=download&id=1uSqHWH3PTFm9QyvtewN1DUkqWD6diDf3",
-        "video_preview": "https://drive.google.com/file/d/1uSqHWH3PTFm9QyvtewN1DUkqWD6diDf3/view"
-      }
-    ],
-    "data_hora": "2026-12-23 15:45",
-    "midias": [
-      {
-        "nome": "Vídeo sem fala",
-        "tipo": "video",
-        "data_hora": "2026-12-23 15:45",
-        "download": "https://drive.google.com/uc?export=download&id=1uSqHWH3PTFm9QyvtewN1DUkqWD6diDf3",
-        "preview": "https://drive.google.com/file/d/1uSqHWH3PTFm9QyvtewN1DUkqWD6diDf3/view",
-        "thumbnail": "https://drive.google.com/thumbnail?id=1uSqHWH3PTFm9QyvtewN1DUkqWD6diDf3&sz=w1080"
-      },
-      {
-        "nome": "Cena aprovada (foto)",
-        "tipo": "imagem",
-        "data_hora": "2026-12-23 15:45",
-        "download": "https://drive.google.com/uc?export=download&id=1Qzmbn_NE6AvarDgoOzNH1P_o8V7xsekH",
-        "preview": "https://drive.google.com/file/d/1Qzmbn_NE6AvarDgoOzNH1P_o8V7xsekH/view",
-        "thumbnail": "https://drive.google.com/thumbnail?id=1Qzmbn_NE6AvarDgoOzNH1P_o8V7xsekH&sz=w1080"
-      }
-    ]
-  },
-  {
-    "foto": "https://drive.google.com/thumbnail?id=1RH2hhfbLUhJsACdP6e4iwfpznj8xLSck&sz=w1080",
-    "produtos": [
-      {
-        "cores": [],
-        "link": "https://shopee.com.br/Kit-Lumin%C3%A1rias-LED-Recarreg%C3%A1veis-com-Sensor-de-Presen%C3%A7a-Magn%C3%A9tica-i.1861378266.58270545883",
-        "nome": "Kit Luminárias LED com Sensor de Presença Magnética",
-        "preco": "R$ 23,49"
-      }
-    ],
-    "slug": "larissa-kit-luminarias-led-sensor",
-    "titulo": "Kit Luminárias LED Recarregáveis com Sensor de Presença Magnética",
-    "video": "https://drive.google.com/uc?export=download&id=1hATUdd7J830QylIpakS5SW5XxL9ompRK",
-    "video_preview": "https://drive.google.com/file/d/1hATUdd7J830QylIpakS5SW5XxL9ompRK/view",
-    "videos": [
-      {
-        "nome": "meiga sem fala",
-        "video": "https://drive.google.com/uc?export=download&id=10ScQkSpAUcgmmZ9vCXqA4WxiCYTIPQcn",
-        "video_preview": "https://drive.google.com/file/d/10ScQkSpAUcgmmZ9vCXqA4WxiCYTIPQcn/view"
-      }
-    ],
-    "data_hora": "2026-12-23 08:43",
-    "midias": [
-      {
-        "nome": "Vídeo final vertical",
-        "tipo": "video",
-        "data_hora": "2026-12-23 08:43",
-        "download": "https://drive.google.com/uc?export=download&id=1hATUdd7J830QylIpakS5SW5XxL9ompRK",
-        "preview": "https://drive.google.com/file/d/1hATUdd7J830QylIpakS5SW5XxL9ompRK/view",
-        "thumbnail": "https://drive.google.com/thumbnail?id=1hATUdd7J830QylIpakS5SW5XxL9ompRK&sz=w1080"
-      },
-      {
-        "nome": "Vídeo meiga sem fala",
-        "tipo": "video",
-        "data_hora": "2026-12-23 08:43",
-        "download": "https://drive.google.com/uc?export=download&id=10ScQkSpAUcgmmZ9vCXqA4WxiCYTIPQcn",
-        "preview": "https://drive.google.com/file/d/10ScQkSpAUcgmmZ9vCXqA4WxiCYTIPQcn/view",
-        "thumbnail": "https://drive.google.com/thumbnail?id=10ScQkSpAUcgmmZ9vCXqA4WxiCYTIPQcn&sz=w1080"
-      },
-      {
-        "nome": "Cena aprovada (foto)",
-        "tipo": "imagem",
-        "data_hora": "2026-12-23 08:43",
-        "download": "https://drive.google.com/uc?export=download&id=1RH2hhfbLUhJsACdP6e4iwfpznj8xLSck",
-        "preview": "https://drive.google.com/file/d/1RH2hhfbLUhJsACdP6e4iwfpznj8xLSck/view",
-        "thumbnail": "https://drive.google.com/thumbnail?id=1RH2hhfbLUhJsACdP6e4iwfpznj8xLSck&sz=w1080"
       }
     ]
   },
