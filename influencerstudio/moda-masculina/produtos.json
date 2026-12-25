@@ -23,6 +23,37 @@
     "criado_em": "2026-12-22T11:35:20-03:00"
   },
   {
+    "slug": "look6-jaqueta-juliet-maleta-rooftop",
+    "titulo": "Look Jaqueta Preta + Juliet Azul + Maleta Rooftop",
+    "foto": "https://drive.google.com/thumbnail?id=1vjuoRBgRVG8W2qnzCfAfm2RZ6P7sgCTf&sz=w1080",
+    "video": "https://drive.google.com/uc?export=download&id=1tldcKw5Dz_YMRXFXPtR92vLqPlFdUdQn",
+    "video_preview": "https://drive.google.com/file/d/1tldcKw5Dz_YMRXFXPtR92vLqPlFdUdQn/view",
+    "produtos": [
+      {
+        "nome": "Jaqueta preta sem touca",
+        "link": "https://s.shopee.com.br/1BOr3Saibc",
+        "cores": []
+      },
+      {
+        "nome": "Juliet lente azul",
+        "link": "https://s.shopee.com.br/40j2QlRlsw",
+        "cores": []
+      },
+      {
+        "nome": "Maleta executiva preta",
+        "link": "https://s.shopee.com.br/3B9vRCaHvY",
+        "cores": []
+      },
+      {
+        "nome": "Boné NY",
+        "link": "https://s.shopee.com.br/5qAgc0fcax",
+        "cores": []
+      }
+    ],
+    "texto": "A jaqueta ou o Juliet azul, qual chamou mais atenção?",
+    "criado_em": "2026-12-21T18:33:50-03:00"
+  },
+  {
     "slug": "look-bone-ny-oculos-camisa",
     "titulo": "Look Boné NY + Óculos Redondo + Camisa Branca",
     "foto": "https://drive.google.com/thumbnail?id=1hsdGS1C2KUuUaI3OmX_f9_dI60Vd1HTj&sz=w1080",
@@ -242,5 +273,36 @@
     "texto": "# Look 3 — Kit Relógio + Juliet (sem cantar, boca quieta)\n\nVídeo: `final/vertical-relogio-juliet-v1.mp4` (vertical 9:16, sem legenda escrita)\nDestinos: Shopee Video, TikTok, YouTube Shorts, Reels\n\n## Legendas curtas (copiar e colar)\n\n1. Relógio dourado + Juliet 😎 detalhe que muda o look inteiro, na vitrine 🔥 #relogiomasculino #juliet #lookmasculino #shopee\n2. Boné NY, jaqueta preta e o brilho no pulso ✨ peças na vitrine #estilomasculino #trap #acessoriosmasculinos\n3. Close no detalhe: é isso que vende o look 🔥 link na vitrine #modamasculina #shopeebrasil\n\n## Produtos em destaque / links\n\n- **Kit relógio + corrente** (sempre juntos): https://s.shopee.com.br/8fUrzKjGLp\n- **Juliet**: https://s.shopee.com.br/40j2QlRlsw\n- **Boné NY**: https://s.shopee.com.br/5qAgc0fcax\n- **Jaqueta preta sem touca**: https://s.shopee.com.br/1BOr3Saibc\n",
     "video_preview": "https://drive.google.com/file/d/1UR1MGrM4qZzHmiILtL6hJtictzl6xCUv/view",
     "criado_em": "2026-12-21T17:12:15-03:00"
+  },
+  {
+    "slug": "look7-jaqueta-juliet-azul-kit-prata",
+    "titulo": "Look Jaqueta Preta + Juliet Azul + Kit Prata",
+    "foto": "https://drive.google.com/thumbnail?id=1Nehujq2q8ncmjNYt3UWT6dBOXHCw3z1n&sz=w1080",
+    "video": "https://drive.google.com/uc?export=download&id=1LDixrYNSPKZkWzO6fbh0_NguD8vWkBVw",
+    "video_preview": "https://drive.google.com/file/d/1LDixrYNSPKZkWzO6fbh0_NguD8vWkBVw/view",
+    "produtos": [
+      {
+        "nome": "Jaqueta preta sem touca",
+        "link": "https://s.shopee.com.br/1BOr3Saibc",
+        "cores": []
+      },
+      {
+        "nome": "Juliet lente azul",
+        "link": "https://s.shopee.com.br/40j2QlRlsw",
+        "cores": []
+      },
+      {
+        "nome": "Kit relógio + corrente prata",
+        "link": "https://s.shopee.com.br/8fUrzKjGLp",
+        "cores": []
+      },
+      {
+        "nome": "Boné NY",
+        "link": "https://s.shopee.com.br/5qAgc0fcax",
+        "cores": []
+      }
+    ],
+    "texto": "Dourado ou prata, qual kit vocês preferem?",
+    "criado_em": "2026-12-21T15:29:12-03:00"
   }
 ]
