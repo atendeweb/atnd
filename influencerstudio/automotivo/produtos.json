@@ -1,105 +1,241 @@
 [
   {
-    "slug": "lixeira-lixocar-tnt-100",
-    "titulo": "Lixeira de Carro Lixocar TNT 100 Unidades Sortido Lixinho de Carro Lixo Carro Lava Rápido Estética Automotiva",
-    "foto": "https://drive.google.com/uc?export=download&id=12Kly8-f-FHDiJbFwTz6__vRoXTgoZUvx",
-    "video": "https://drive.google.com/uc?export=download&id=10N8LOvU26CD-ZEs7-cxRuGOf1ja-Jr46",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1pkU8f3BlHj2MPzmEiF4ybLuDUxTLwMMV",
-    "link_afiliado": "https://s.shopee.com.br/4VfQ88kxdC",
+    "comissao_cartao_pct": null,
+    "comissao_redes_pct": 7.0,
+    "cores": [
+      "Pretinho Baba de Camelo"
+    ],
+    "criado_em": "2026-12-26T13:05:00-03:00",
+    "data": "2026-12-26",
+    "foto": "https://drive.google.com/uc?export=download&id=1U2euduUxNdUPJ4dB8J6O1CwvpnEoSIsR",
+    "hora": "13:05",
+    "link_afiliado": "https://s.shopee.com.br/6q3M8H8GGa",
+    "preco": 25.99,
+    "produtos": [
+      {
+        "cores": [
+          "Pretinho Baba de Camelo"
+        ],
+        "link": "https://s.shopee.com.br/6q3M8H8GGa",
+        "nome": "Pretinho para Pneu Concentrado Brilho Molhado Baba de Camelo"
+      }
+    ],
+    "slug": "pretinho-pneu-baba-de-camelo",
+    "texto": "Qual você escolheria: Pretinho Baba de Camelo?",
+    "titulo": "Pretinho para Pneu Concentrado Brilho Molhado Baba de Camelo",
+    "video": "https://drive.google.com/uc?export=download&id=1tX9obH9ReZZdHAO8Sjd8VLl33Dh_sii7",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1Hv47lZswtNpTGexOtiGZhAeATwH3OhHY"
+  },
+  {
+    "comissao_cartao_pct": null,
+    "comissao_redes_pct": 15.0,
+    "cores": [
+      "H4",
+      "H7",
+      "H11",
+      "HB3/HB4",
+      "H1",
+      "H3"
+    ],
+    "criado_em": "2026-12-26T13:05:00-03:00",
+    "data": "2026-12-26",
+    "foto": "https://drive.google.com/uc?export=download&id=1RgnqmBBLaYMj_n8krX9xTHlqFgRacrLk",
+    "hora": "13:05",
+    "link_afiliado": "https://s.shopee.com.br/9ARGuxorpo",
+    "preco": 57.99,
+    "produtos": [
+      {
+        "cores": [
+          "H4",
+          "H7",
+          "H11",
+          "HB3/HB4",
+          "H1",
+          "H3"
+        ],
+        "link": "https://s.shopee.com.br/9ARGuxorpo",
+        "nome": "Par de Lâmpada Farol Ultra Led Mini H4 Y3 6500K Super Branca 12V"
+      }
+    ],
+    "slug": "lampada-ultra-led-mini-h4-y3",
+    "texto": "Qual você escolheria: H4, H7, H11, HB3/HB4, H1, H3?",
+    "titulo": "Par de Lâmpada Farol Ultra Led Mini H4 Y3 6500K Super Branca 12V",
+    "video": "https://drive.google.com/uc?export=download&id=1dXHmfk4_oOojdbxr20SRIFrRNEqivuG-",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1uRi-7FoeW88Gl_ltLniEcY8ksR8KDNKl"
+  },
+  {
+    "comissao_cartao_pct": null,
+    "comissao_redes_pct": 13.0,
+    "cores": [
+      "Vermelho e preto"
+    ],
+    "criado_em": "2026-12-26T13:05:00-03:00",
+    "data": "2026-12-26",
+    "foto": "https://drive.google.com/uc?export=download&id=1gFD8kBnCE03kupKIRvSsqkBNn52N4e0c",
+    "hora": "13:05",
+    "link_afiliado": "https://s.shopee.com.br/8VBa7kDP7y",
+    "preco": 21.55,
+    "produtos": [
+      {
+        "cores": [
+          "Vermelho e preto"
+        ],
+        "link": "https://s.shopee.com.br/8VBa7kDP7y",
+        "nome": "Par de Terminal Conector Bateria Carro Universal com Chave Engate Rápido"
+      }
+    ],
+    "slug": "terminal-bateria-engate-rapido",
+    "texto": "Qual você escolheria: Vermelho e preto?",
+    "titulo": "Par de Terminal Conector Bateria Carro Universal com Chave Engate Rápido",
+    "video": "https://drive.google.com/uc?export=download&id=1TD7cV-ql7KBF6D4Px17zTJYjMiwdIM0N",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1OMOcQ0pJm07SeuvFJ_KUnw4gutXgcSiO"
+  },
+  {
+    "comissao_cartao_pct": null,
+    "comissao_redes_pct": 14.0,
+    "cores": [
+      "Kit 500ml"
+    ],
+    "criado_em": "2026-12-26T13:05:00-03:00",
+    "data": "2026-12-26",
+    "foto": "https://drive.google.com/uc?export=download&id=1hQ7WhPoVZCWQZQwIbhlUWLN19lKhi8NZ",
+    "hora": "13:05",
+    "link_afiliado": "https://s.shopee.com.br/9ARGwiy2vO",
+    "preco": 62.9,
+    "produtos": [
+      {
+        "cores": [
+          "Kit 500ml"
+        ],
+        "link": "https://s.shopee.com.br/9ARGwiy2vO",
+        "nome": "Restaurax Vonixx Restaurador Plástico Painel Revitalizador + Pneu Pretinho Vintex Vonixx 500ml"
+      }
+    ],
+    "slug": "kit-restaurax-pneu-pretinho-vonixx",
+    "texto": "Qual você escolheria: Kit 500ml?",
+    "titulo": "Restaurax Vonixx Restaurador Plástico Painel Revitalizador + Pneu Pretinho Vintex Vonixx 500ml",
+    "video": "https://drive.google.com/uc?export=download&id=1Sg7lfy-fwXbNI6uYupw_cDahBvjAGiIc",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1lNUZSnQFAojXTT1C9J1WOd7JITZm0nkJ"
+  },
+  {
+    "comissao_cartao_pct": null,
+    "comissao_redes_pct": 7.0,
+    "cores": [
+      "2L preto"
+    ],
+    "criado_em": "2026-12-26T13:05:00-03:00",
+    "data": "2026-12-26",
+    "foto": "https://drive.google.com/uc?export=download&id=1FiIajctyHUVlEotsznV7u63_iTVCgD2q",
+    "hora": "13:05",
+    "link_afiliado": "https://s.shopee.com.br/gSip6unri",
+    "preco": 32.9,
+    "produtos": [
+      {
+        "cores": [
+          "2L preto"
+        ],
+        "link": "https://s.shopee.com.br/gSip6unri",
+        "nome": "Pulverizador Manual Snow Foam 2L Borrifador Espuma Ativa Alta Pressão Pré-Lavagem Lava Carro Moto Detailing"
+      }
+    ],
+    "slug": "pulverizador-snow-foam-manual-2l",
+    "texto": "Qual você escolheria: 2L preto?",
+    "titulo": "Pulverizador Manual Snow Foam 2L Borrifador Espuma Ativa Alta Pressão Pré-Lavagem Lava Carro Moto Detailing",
+    "video": "https://drive.google.com/uc?export=download&id=1UD8r7Y1zFhuNzHTCrnzdNvUgfan1aQRD",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1Qeb9ED0TOdl1kIwXfqaCR2YlLtr-0wl6"
+  },
+  {
     "comissao_cartao_pct": 16.5,
     "comissao_redes_pct": 18.0,
-    "preco": "R$23,99",
-    "data": "2026-12-25",
-    "hora": "16:40",
     "cores": [
       "Cor sortida lisa (100 unidades)"
     ],
-    "texto": "Seu carro vive com papel no console?",
     "criado_em": "2026-12-25T16:40:00-03:00",
+    "data": "2026-12-25",
+    "foto": "https://drive.google.com/uc?export=download&id=12Kly8-f-FHDiJbFwTz6__vRoXTgoZUvx",
+    "hora": "16:40",
+    "link_afiliado": "https://s.shopee.com.br/4VfQ88kxdC",
+    "preco": "R$23,99",
     "produtos": [
       {
-        "nome": "Lixeira de Carro Lixocar TNT 100 Unidades Sortido Lixinho de Carro Lixo Carro Lava Rápido Estética Automotiva",
-        "link": "https://s.shopee.com.br/4VfQ88kxdC",
         "cores": [
           "Cor sortida lisa (100 unidades)"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/4VfQ88kxdC",
+        "nome": "Lixeira de Carro Lixocar TNT 100 Unidades Sortido Lixinho de Carro Lixo Carro Lava Rápido Estética Automotiva"
       }
-    ]
+    ],
+    "slug": "lixeira-lixocar-tnt-100",
+    "texto": "Seu carro vive com papel no console?",
+    "titulo": "Lixeira de Carro Lixocar TNT 100 Unidades Sortido Lixinho de Carro Lixo Carro Lava Rápido Estética Automotiva",
+    "video": "https://drive.google.com/uc?export=download&id=10N8LOvU26CD-ZEs7-cxRuGOf1ja-Jr46",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1pkU8f3BlHj2MPzmEiF4ybLuDUxTLwMMV"
   },
   {
-    "slug": "capa-protetora-banco-dianteiro-pet",
-    "titulo": "Capa Protetora Impermeável Para Banco Carro Pet Cão Gato Para Banco Veicular Dianteiro Varias Cores",
-    "foto": "https://drive.google.com/uc?export=download&id=1xoB-mOTeuvvOiPWTmWhGocwp0SYAgVFN",
-    "video": "https://drive.google.com/uc?export=download&id=1n0SnIt_OG7OEB62QCs1asL_oMNcB9zPy",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=13jpeVv4qeLm0mUmS0v0ObX9tJJJZRMlh",
-    "link_afiliado": "https://s.shopee.com.br/3g6J8mjl3z",
     "comissao_cartao_pct": 21.5,
     "comissao_redes_pct": 23.0,
-    "preco": "R$24,90 - R$39,99",
-    "data": "2026-12-25",
-    "hora": "16:40",
     "cores": [
       "Vermelho",
       "Marrom",
       "Preto",
       "Avelã"
     ],
-    "texto": "Seu pet já arranhou o banco?",
     "criado_em": "2026-12-25T16:40:00-03:00",
+    "data": "2026-12-25",
+    "foto": "https://drive.google.com/uc?export=download&id=1xoB-mOTeuvvOiPWTmWhGocwp0SYAgVFN",
+    "hora": "16:40",
+    "link_afiliado": "https://s.shopee.com.br/3g6J8mjl3z",
+    "preco": "R$24,90 - R$39,99",
     "produtos": [
       {
-        "nome": "Capa Protetora Impermeável Para Banco Carro Pet Cão Gato Para Banco Veicular Dianteiro Varias Cores",
-        "link": "https://s.shopee.com.br/3g6J8mjl3z",
         "cores": [
           "Vermelho",
           "Marrom",
           "Preto",
           "Avelã"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/3g6J8mjl3z",
+        "nome": "Capa Protetora Impermeável Para Banco Carro Pet Cão Gato Para Banco Veicular Dianteiro Varias Cores"
       }
-    ]
+    ],
+    "slug": "capa-protetora-banco-dianteiro-pet",
+    "texto": "Seu pet já arranhou o banco?",
+    "titulo": "Capa Protetora Impermeável Para Banco Carro Pet Cão Gato Para Banco Veicular Dianteiro Varias Cores",
+    "video": "https://drive.google.com/uc?export=download&id=1n0SnIt_OG7OEB62QCs1asL_oMNcB9zPy",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=13jpeVv4qeLm0mUmS0v0ObX9tJJJZRMlh"
   },
   {
-    "slug": "rede-elastica-velcro-porta-malas",
-    "titulo": "Rede Elástica Organizadora Com Velcro Para Porta Malas Universal Para Carro Suvs Caminhonetes",
-    "foto": "https://drive.google.com/uc?export=download&id=11XumC2v8R3KKPwGKddvGn9iQhOpjPvvC",
-    "video": "https://drive.google.com/uc?export=download&id=1EFXbb9J1DpjNenpE-oQ8U1YzFbXl76Pd",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1VyHO-9hsWlmseiO9egxNJW1v1MQ2ALRP",
-    "link_afiliado": "https://s.shopee.com.br/907pUj4I07",
     "comissao_cartao_pct": 10.5,
     "comissao_redes_pct": 12.0,
-    "preco": "R$29,90 - R$39,90",
-    "data": "2026-12-25",
-    "hora": "16:40",
     "cores": [
       "25 x 40 cm",
       "25 x 80 cm"
     ],
-    "texto": "Suas compras rolam no porta-malas?",
     "criado_em": "2026-12-25T16:40:00-03:00",
+    "data": "2026-12-25",
+    "foto": "https://drive.google.com/uc?export=download&id=11XumC2v8R3KKPwGKddvGn9iQhOpjPvvC",
+    "hora": "16:40",
+    "link_afiliado": "https://s.shopee.com.br/907pUj4I07",
+    "preco": "R$29,90 - R$39,90",
     "produtos": [
       {
-        "nome": "Rede Elástica Organizadora Com Velcro Para Porta Malas Universal Para Carro Suvs Caminhonetes",
-        "link": "https://s.shopee.com.br/907pUj4I07",
         "cores": [
           "25 x 40 cm",
           "25 x 80 cm"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/907pUj4I07",
+        "nome": "Rede Elástica Organizadora Com Velcro Para Porta Malas Universal Para Carro Suvs Caminhonetes"
       }
-    ]
+    ],
+    "slug": "rede-elastica-velcro-porta-malas",
+    "texto": "Suas compras rolam no porta-malas?",
+    "titulo": "Rede Elástica Organizadora Com Velcro Para Porta Malas Universal Para Carro Suvs Caminhonetes",
+    "video": "https://drive.google.com/uc?export=download&id=1EFXbb9J1DpjNenpE-oQ8U1YzFbXl76Pd",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1VyHO-9hsWlmseiO9egxNJW1v1MQ2ALRP"
   },
   {
-    "slug": "protetores-macaneta-soleira-transparente",
-    "titulo": "Protetores de Maçaneta e Soleira de Carro - RESINADO OU PELÍCULA - Transparente e Universal",
-    "foto": "https://drive.google.com/uc?export=download&id=1YfWLBJmiGYsS8AK67QLCDe4cWtYEj5n9",
-    "video": "https://drive.google.com/uc?export=download&id=1YA1JiurmHMx3365y1sXI2KQkg-kd7gBl",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1npiEXFJFQm0A_ZcqVtF__CePZ0wOw3lK",
-    "link_afiliado": "https://s.shopee.com.br/7AgBJV2kfT",
     "comissao_cartao_pct": 10.5,
     "comissao_redes_pct": 12.0,
-    "preco": "R$12,90 - R$41,90",
-    "data": "2026-12-25",
-    "hora": "16:40",
     "cores": [
       "Tipo 1 - Simples",
       "Tipo 2 - Simples",
@@ -112,12 +248,14 @@
       "Soleira + Tipo 2 Completo",
       "Soleira + RESINADO Completo"
     ],
-    "texto": "Sua maçaneta já tem risco de unha?",
     "criado_em": "2026-12-25T16:40:00-03:00",
+    "data": "2026-12-25",
+    "foto": "https://drive.google.com/uc?export=download&id=1YfWLBJmiGYsS8AK67QLCDe4cWtYEj5n9",
+    "hora": "16:40",
+    "link_afiliado": "https://s.shopee.com.br/7AgBJV2kfT",
+    "preco": "R$12,90 - R$41,90",
     "produtos": [
       {
-        "nome": "Protetores de Maçaneta e Soleira de Carro - RESINADO OU PELÍCULA - Transparente e Universal",
-        "link": "https://s.shopee.com.br/7AgBJV2kfT",
         "cores": [
           "Tipo 1 - Simples",
           "Tipo 2 - Simples",
@@ -129,374 +267,381 @@
           "Soleira + Tipo 1 Completo",
           "Soleira + Tipo 2 Completo",
           "Soleira + RESINADO Completo"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/7AgBJV2kfT",
+        "nome": "Protetores de Maçaneta e Soleira de Carro - RESINADO OU PELÍCULA - Transparente e Universal"
       }
-    ]
+    ],
+    "slug": "protetores-macaneta-soleira-transparente",
+    "texto": "Sua maçaneta já tem risco de unha?",
+    "titulo": "Protetores de Maçaneta e Soleira de Carro - RESINADO OU PELÍCULA - Transparente e Universal",
+    "video": "https://drive.google.com/uc?export=download&id=1YA1JiurmHMx3365y1sXI2KQkg-kd7gBl",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1npiEXFJFQm0A_ZcqVtF__CePZ0wOw3lK"
   },
   {
-    "slug": "mesa-bandeja-dobravel-banco-traseiro",
-    "titulo": "Mesa Bandeja Dobrável Para Carro Banco Traseiro Encosto Com 2 Porta Copos Organizador Automotivo",
-    "foto": "https://drive.google.com/uc?export=download&id=1gKMlMtvzD1oNcCf72hsRI9YFob4IU50Q",
-    "video": "https://drive.google.com/uc?export=download&id=1bX-MkQ6nxP0Z97o-iNdVlubJ2NZAXQsO",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1R1wtTE-MJV_Oh48qoiQmQRFjYnwMFisC",
-    "link_afiliado": "https://s.shopee.com.br/30j0iL6n7s",
     "comissao_cartao_pct": 11.5,
     "comissao_redes_pct": 13.0,
-    "preco": "R$36,00",
-    "data": "2026-12-25",
-    "hora": "16:40",
     "cores": [
       "Cinza escuro/preto (sem variação de cor no anúncio)"
     ],
-    "texto": "Quem viaja atrás merece mesinha?",
     "criado_em": "2026-12-25T16:40:00-03:00",
+    "data": "2026-12-25",
+    "foto": "https://drive.google.com/uc?export=download&id=1gKMlMtvzD1oNcCf72hsRI9YFob4IU50Q",
+    "hora": "16:40",
+    "link_afiliado": "https://s.shopee.com.br/30j0iL6n7s",
+    "preco": "R$36,00",
     "produtos": [
       {
-        "nome": "Mesa Bandeja Dobrável Para Carro Banco Traseiro Encosto Com 2 Porta Copos Organizador Automotivo",
-        "link": "https://s.shopee.com.br/30j0iL6n7s",
         "cores": [
           "Cinza escuro/preto (sem variação de cor no anúncio)"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/30j0iL6n7s",
+        "nome": "Mesa Bandeja Dobrável Para Carro Banco Traseiro Encosto Com 2 Porta Copos Organizador Automotivo"
       }
-    ]
+    ],
+    "slug": "mesa-bandeja-dobravel-banco-traseiro",
+    "texto": "Quem viaja atrás merece mesinha?",
+    "titulo": "Mesa Bandeja Dobrável Para Carro Banco Traseiro Encosto Com 2 Porta Copos Organizador Automotivo",
+    "video": "https://drive.google.com/uc?export=download&id=1bX-MkQ6nxP0Z97o-iNdVlubJ2NZAXQsO",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1R1wtTE-MJV_Oh48qoiQmQRFjYnwMFisC"
   },
   {
-    "slug": "capa-volante-couro",
-    "titulo": "Capa de Volante em Couro com Costura Vermelha",
-    "foto": "https://drive.google.com/uc?export=download&id=1WQxiL7ieoh-WnUQEC_6gRP_fFFszYd0w",
-    "video": "https://drive.google.com/uc?export=download&id=1JBHMzHp3dd2fzJ7NFObaCopxXcEqyOSc",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1I43V7D-g6HPNFfkSnZRughCxckqRLYQx",
     "criado_em": "2026-12-24T17:23:00-03:00",
+    "foto": "https://drive.google.com/uc?export=download&id=1WQxiL7ieoh-WnUQEC_6gRP_fFFszYd0w",
     "produtos": [
       {
-        "nome": "Capa de Volante em Couro com Costura Vermelha",
-        "link": "https://s.shopee.com.br/A00KiVCso2",
         "cores": [
           "preto com costura vermelha"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/A00KiVCso2",
+        "nome": "Capa de Volante em Couro com Costura Vermelha"
       }
     ],
-    "texto": "Couro com costura vermelha: combina com o seu volante?"
+    "slug": "capa-volante-couro",
+    "texto": "Couro com costura vermelha: combina com o seu volante?",
+    "titulo": "Capa de Volante em Couro com Costura Vermelha",
+    "video": "https://drive.google.com/uc?export=download&id=1JBHMzHp3dd2fzJ7NFObaCopxXcEqyOSc",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1I43V7D-g6HPNFfkSnZRughCxckqRLYQx"
   },
   {
-    "slug": "escova-detalhamento-rodas",
-    "titulo": "Escova de Detalhamento para Rodas",
+    "criado_em": "2026-12-24T17:23:00-03:00",
     "foto": "https://drive.google.com/uc?export=download&id=1IWfQzQyw30YRv5Ob_1qFzQ0AyDFZI0Ex",
-    "video": "https://drive.google.com/uc?export=download&id=1BLroIieG27FbgHgJMSQ_iDHMYPk_AnL2",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1qud4OXQtKAvcmm8FCu4zgMY-D3JoIUam",
-    "criado_em": "2026-12-24T17:23:00-03:00",
     "produtos": [
       {
-        "nome": "Escova de Detalhamento para Rodas",
+        "cores": [
+          "preto"
+        ],
         "link": "https://s.shopee.com.br/9KkdvIF5Qa",
-        "cores": [
-          "preto"
-        ]
+        "nome": "Escova de Detalhamento para Rodas"
       }
     ],
-    "texto": "Roda limpa ate nos cantinhos: voce usa escova de detalhamento?"
+    "slug": "escova-detalhamento-rodas",
+    "texto": "Roda limpa ate nos cantinhos: voce usa escova de detalhamento?",
+    "titulo": "Escova de Detalhamento para Rodas",
+    "video": "https://drive.google.com/uc?export=download&id=1BLroIieG27FbgHgJMSQ_iDHMYPk_AnL2",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1qud4OXQtKAvcmm8FCu4zgMY-D3JoIUam"
   },
   {
-    "slug": "capa-banco-carro-couro",
-    "titulo": "Jogo de Capas de Banco em Couro Sintético Chevrolet",
+    "criado_em": "2026-12-24T17:23:00-03:00",
     "foto": "https://drive.google.com/uc?export=download&id=1FCSd4ZaBhsTl0hwgVI5T7pT0NfkNc28-",
-    "video": "https://drive.google.com/uc?export=download&id=1GKMymfkHIpEHssf2cdujO8VoE82GKTRh",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1T74JEsINPgnbDgiOaBacPsHgmZ4A6BAQ",
-    "criado_em": "2026-12-24T17:23:00-03:00",
     "produtos": [
       {
-        "nome": "Jogo de Capas de Banco em Couro Sintético Chevrolet",
-        "link": "https://s.shopee.com.br/3VmqyZxIAe",
         "cores": [
           "preto"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/3VmqyZxIAe",
+        "nome": "Jogo de Capas de Banco em Couro Sintético Chevrolet"
       }
     ],
-    "texto": "Banco de couro sintetico com logo dourado: aprovado?"
+    "slug": "capa-banco-carro-couro",
+    "texto": "Banco de couro sintetico com logo dourado: aprovado?",
+    "titulo": "Jogo de Capas de Banco em Couro Sintético Chevrolet",
+    "video": "https://drive.google.com/uc?export=download&id=1GKMymfkHIpEHssf2cdujO8VoE82GKTRh",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1T74JEsINPgnbDgiOaBacPsHgmZ4A6BAQ"
   },
   {
-    "slug": "martelo-seguranca-veicular",
-    "titulo": "Martelo de Segurança Veicular Chaveiro",
-    "foto": "https://drive.google.com/uc?export=download&id=1tMBCaj1If6E70qfPpUUB6V3b4Qnwqz9V",
-    "video": "https://drive.google.com/uc?export=download&id=1Fj3icnzZqBE0cLxMn1RlbCAE24NGrNB8",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1EIcDY6Ay-FQ9UHiIohp-DoD5kh7ShA38",
     "criado_em": "2026-12-24T17:23:00-03:00",
+    "foto": "https://drive.google.com/uc?export=download&id=1tMBCaj1If6E70qfPpUUB6V3b4Qnwqz9V",
     "produtos": [
       {
-        "nome": "Martelo de Segurança Veicular Chaveiro",
-        "link": "https://s.shopee.com.br/8poNKNyVNu",
         "cores": [
           "verde"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/8poNKNyVNu",
+        "nome": "Martelo de Segurança Veicular Chaveiro"
       }
     ],
-    "texto": "Quebra-vidro e corta-cinto no chaveiro: voce ja tem um no carro?"
+    "slug": "martelo-seguranca-veicular",
+    "texto": "Quebra-vidro e corta-cinto no chaveiro: voce ja tem um no carro?",
+    "titulo": "Martelo de Segurança Veicular Chaveiro",
+    "video": "https://drive.google.com/uc?export=download&id=1Fj3icnzZqBE0cLxMn1RlbCAE24NGrNB8",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1EIcDY6Ay-FQ9UHiIohp-DoD5kh7ShA38"
   },
   {
-    "slug": "pano-microfibra-carro",
-    "titulo": "Pano Toalha de Microfibra Grande para Carro",
-    "foto": "https://drive.google.com/uc?export=download&id=1vX716rtheMr7IYYpZ6GXaLH-9PVx0Ufx",
-    "video": "https://drive.google.com/uc?export=download&id=1Uw5-v7IlCUfzXHLHTaWpS5QcGW9zQe4D",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1FDJpBumOMQOYvxZIJpwISJp5gWIoAJ-T",
     "criado_em": "2026-12-24T17:23:00-03:00",
+    "foto": "https://drive.google.com/uc?export=download&id=1vX716rtheMr7IYYpZ6GXaLH-9PVx0Ufx",
     "produtos": [
       {
-        "nome": "Pano Toalha de Microfibra Grande para Carro",
-        "link": "https://s.shopee.com.br/3BA0a01fgF",
         "cores": [
           "amarelo e preto"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/3BA0a01fgF",
+        "nome": "Pano Toalha de Microfibra Grande para Carro"
       }
     ],
-    "texto": "Amarelo de um lado, preto do outro: qual lado voce usa pra secar?"
+    "slug": "pano-microfibra-carro",
+    "texto": "Amarelo de um lado, preto do outro: qual lado voce usa pra secar?",
+    "titulo": "Pano Toalha de Microfibra Grande para Carro",
+    "video": "https://drive.google.com/uc?export=download&id=1Uw5-v7IlCUfzXHLHTaWpS5QcGW9zQe4D",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1FDJpBumOMQOYvxZIJpwISJp5gWIoAJ-T"
   },
   {
-    "slug": "compressor-ar-portatil-digital",
-    "titulo": "Compressor de Ar Portátil Digital Recarregável Inflador Pneu Carro Moto Bike USB LED Multi-função 4 em 1 PowerBank",
-    "foto": "https://drive.google.com/uc?export=download&id=1m3lxHMoCqUaY0LbKoM8ddjofPTysCz1B",
-    "video": "https://drive.google.com/uc?export=download&id=1Ovvx1R_0_exxXNcujjfbkuPWRCIpmW0a",
-    "video_horizontal": "",
     "criado_em": "2026-12-23T13:23:00-03:00",
+    "foto": "https://drive.google.com/uc?export=download&id=1m3lxHMoCqUaY0LbKoM8ddjofPTysCz1B",
     "produtos": [
       {
-        "nome": "Compressor de Ar Portátil Digital Recarregável Inflador Pneu Carro Moto Bike USB LED Multi-função 4 em 1 PowerBank",
-        "link": "https://s.shopee.com.br/60UALSqKzC",
         "cores": [
           "preto"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/60UALSqKzC",
+        "nome": "Compressor de Ar Portátil Digital Recarregável Inflador Pneu Carro Moto Bike USB LED Multi-função 4 em 1 PowerBank"
       }
     ],
-    "texto": "Pneu murcho na estrada: você resolve na hora ou espera socorro?"
+    "slug": "compressor-ar-portatil-digital",
+    "texto": "Pneu murcho na estrada: você resolve na hora ou espera socorro?",
+    "titulo": "Compressor de Ar Portátil Digital Recarregável Inflador Pneu Carro Moto Bike USB LED Multi-função 4 em 1 PowerBank",
+    "video": "https://drive.google.com/uc?export=download&id=1Ovvx1R_0_exxXNcujjfbkuPWRCIpmW0a",
+    "video_horizontal": ""
   },
   {
-    "slug": "suporte-celular-ventosa-painel",
-    "titulo": "Suporte de Celular para Carro Veicular com Ventosa Ajustável Rotação 360 Graus para Painel e Para-brisa",
-    "foto": "https://drive.google.com/uc?export=download&id=1G6W_6b7WX4BJ-VWeDa1U3FzTvjRgfBbo",
-    "video": "https://drive.google.com/uc?export=download&id=1_wnY1gAVPTUMFI6mDDZHM54-2ivjhWxA",
-    "video_horizontal": "",
     "criado_em": "2026-12-23T13:23:00-03:00",
+    "foto": "https://drive.google.com/uc?export=download&id=1G6W_6b7WX4BJ-VWeDa1U3FzTvjRgfBbo",
     "produtos": [
       {
-        "nome": "Suporte de Celular para Carro Veicular com Ventosa Ajustável Rotação 360 Graus para Painel e Para-brisa",
-        "link": "https://s.shopee.com.br/70MhXM2uyI",
         "cores": [
           "preto fibra de carbono"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/70MhXM2uyI",
+        "nome": "Suporte de Celular para Carro Veicular com Ventosa Ajustável Rotação 360 Graus para Painel e Para-brisa"
       }
     ],
-    "texto": "GPS firme no painel ou no para-brisa: onde vocês preferem?"
+    "slug": "suporte-celular-ventosa-painel",
+    "texto": "GPS firme no painel ou no para-brisa: onde vocês preferem?",
+    "titulo": "Suporte de Celular para Carro Veicular com Ventosa Ajustável Rotação 360 Graus para Painel e Para-brisa",
+    "video": "https://drive.google.com/uc?export=download&id=1_wnY1gAVPTUMFI6mDDZHM54-2ivjhWxA",
+    "video_horizontal": ""
   },
   {
-    "slug": "carregador-veicular-turbo-hrebos-38w",
-    "titulo": "Carregador Veicular Tipo-C Turbo 20w HRebos HS-355c Fonte Carro",
-    "foto": "https://drive.google.com/uc?export=download&id=1knRR3Ra-6AOuemocoKVPQwSSaZMNKeox",
-    "video": "https://drive.google.com/uc?export=download&id=17Idkr-KntKkqPO-ZYyQDUu0mTxCw7kg5",
-    "video_horizontal": "",
     "criado_em": "2026-12-23T13:23:00-03:00",
+    "foto": "https://drive.google.com/uc?export=download&id=1knRR3Ra-6AOuemocoKVPQwSSaZMNKeox",
     "produtos": [
       {
-        "nome": "Carregador Veicular Tipo-C Turbo 20w HRebos HS-355c Fonte Carro",
-        "link": "https://s.shopee.com.br/2g6bKcN9a7",
         "cores": [
           "prateado"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/2g6bKcN9a7",
+        "nome": "Carregador Veicular Tipo-C Turbo 20w HRebos HS-355c Fonte Carro"
       }
     ],
-    "texto": "Carga turbo no carro: seu celular aguenta o dia todo?"
+    "slug": "carregador-veicular-turbo-hrebos-38w",
+    "texto": "Carga turbo no carro: seu celular aguenta o dia todo?",
+    "titulo": "Carregador Veicular Tipo-C Turbo 20w HRebos HS-355c Fonte Carro",
+    "video": "https://drive.google.com/uc?export=download&id=17Idkr-KntKkqPO-ZYyQDUu0mTxCw7kg5",
+    "video_horizontal": ""
   },
   {
-    "slug": "organizador-porta-malas-byd",
-    "titulo": "Organizador de Porta-Malas para Carro Universal BYD Dolphin mini Grande Capacidade Impermeável",
-    "foto": "https://drive.google.com/uc?export=download&id=1j-EwgdumYRtI7S1nKwPM-7HpK14uA6kd",
-    "video": "https://drive.google.com/uc?export=download&id=1LXOFdmwBvcZ-DQy7aSWoBpD2jnV3EEZE",
-    "video_horizontal": "",
     "criado_em": "2026-12-23T13:23:00-03:00",
+    "foto": "https://drive.google.com/uc?export=download&id=1j-EwgdumYRtI7S1nKwPM-7HpK14uA6kd",
     "produtos": [
       {
-        "nome": "Organizador de Porta-Malas para Carro Universal BYD Dolphin mini Grande Capacidade Impermeável",
-        "link": "https://s.shopee.com.br/2m2ZpF5m5G",
         "cores": [
           "preto"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/2m2ZpF5m5G",
+        "nome": "Organizador de Porta-Malas para Carro Universal BYD Dolphin mini Grande Capacidade Impermeável"
       }
     ],
-    "texto": "Porta-malas organizado ou bagunça total: como tá o seu?"
+    "slug": "organizador-porta-malas-byd",
+    "texto": "Porta-malas organizado ou bagunça total: como tá o seu?",
+    "titulo": "Organizador de Porta-Malas para Carro Universal BYD Dolphin mini Grande Capacidade Impermeável",
+    "video": "https://drive.google.com/uc?export=download&id=1LXOFdmwBvcZ-DQy7aSWoBpD2jnV3EEZE",
+    "video_horizontal": ""
   },
   {
-    "slug": "quebra-sol-para-brisa-carro",
-    "titulo": "Quebra sol para brisa carro protetor solar guarda chuva Painel Guarda Sol Proteção Solar Uv para-brisa",
-    "foto": "https://drive.google.com/uc?export=download&id=1FIzH68XWTTN4LvgsABGRWWIK65nEHOoy",
-    "video": "https://drive.google.com/uc?export=download&id=1kq_6HDw1hSDwdTKfZEoyJqUORHIypj0s",
-    "video_horizontal": "",
     "criado_em": "2026-12-23T13:23:00-03:00",
+    "foto": "https://drive.google.com/uc?export=download&id=1FIzH68XWTTN4LvgsABGRWWIK65nEHOoy",
     "produtos": [
       {
-        "nome": "Quebra sol para brisa carro protetor solar guarda chuva Painel Guarda Sol Proteção Solar Uv para-brisa",
-        "link": "https://s.shopee.com.br/1qXyIuV6E8",
         "cores": [
           "Branco liso",
           "Olhos vermelhos",
           "Olhos azuis",
           "Semi-ocultação"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/1qXyIuV6E8",
+        "nome": "Quebra sol para brisa carro protetor solar guarda chuva Painel Guarda Sol Proteção Solar Uv para-brisa"
       }
     ],
-    "texto": "Qual estampa vocês escolheriam: olhos azuis, vermelhos ou branco liso?"
+    "slug": "quebra-sol-para-brisa-carro",
+    "texto": "Qual estampa vocês escolheriam: olhos azuis, vermelhos ou branco liso?",
+    "titulo": "Quebra sol para brisa carro protetor solar guarda chuva Painel Guarda Sol Proteção Solar Uv para-brisa",
+    "video": "https://drive.google.com/uc?export=download&id=1kq_6HDw1hSDwdTKfZEoyJqUORHIypj0s",
+    "video_horizontal": ""
   },
   {
-    "slug": "mini-aspirador-de-pó-portátil-3-em-1-usb",
-    "titulo": "Mini aspirador de pó portátil 3 em 1 USB recarregável Automotivo",
-    "foto": "https://down-br.img.susercontent.com/file/br-11134207-820l9-mrbybq00j5s795",
-    "video": "https://drive.google.com/uc?export=download&id=1JuXEy8Uygx29FhrkI19zcULhDhuKSYL8",
-    "video_horizontal": "",
     "criado_em": "2026-12-22T11:57:58.236-03:00",
+    "foto": "https://down-br.img.susercontent.com/file/br-11134207-820l9-mrbybq00j5s795",
     "produtos": [
       {
-        "nome": "Mini aspirador de pó portátil 3 em 1 USB recarregável Automotivo",
+        "cores": [
+          "preto"
+        ],
         "link": "https://s.shopee.com.br/9AR6iXT4vB",
-        "cores": [
-          "preto"
-        ]
+        "nome": "Mini aspirador de pó portátil 3 em 1 USB recarregável Automotivo"
       }
     ],
-    "texto": "Carro, casa ou teclado: onde você usaria primeiro?"
+    "slug": "mini-aspirador-de-pó-portátil-3-em-1-usb",
+    "texto": "Carro, casa ou teclado: onde você usaria primeiro?",
+    "titulo": "Mini aspirador de pó portátil 3 em 1 USB recarregável Automotivo",
+    "video": "https://drive.google.com/uc?export=download&id=1JuXEy8Uygx29FhrkI19zcULhDhuKSYL8",
+    "video_horizontal": ""
   },
   {
-    "slug": "mini-aspirador-de-pó-portátil-para-carro",
-    "titulo": "Mini Aspirador De Pó Portátil Para Carro Sem Fio 120W Recarregável USB",
-    "foto": "https://down-br.img.susercontent.com/file/sg-11134201-825aq-mgd7chtl4fez0f",
-    "video": "https://drive.google.com/uc?export=download&id=1A41eVhKvUoTfnRItULskdcZ69PAZEwZW",
-    "video_horizontal": "",
     "criado_em": "2026-12-22T11:56:23.176-03:00",
+    "foto": "https://down-br.img.susercontent.com/file/sg-11134201-825aq-mgd7chtl4fez0f",
     "produtos": [
       {
-        "nome": "Mini Aspirador De Pó Portátil Para Carro Sem Fio 120W Recarregável USB",
-        "link": "https://s.shopee.com.br/3Vmjy86FZS",
         "cores": [
           "preto"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/3Vmjy86FZS",
+        "nome": "Mini Aspirador De Pó Portátil Para Carro Sem Fio 120W Recarregável USB"
       }
     ],
-    "texto": "Banco do carro limpo em quantos minutos você acha?"
+    "slug": "mini-aspirador-de-pó-portátil-para-carro",
+    "texto": "Banco do carro limpo em quantos minutos você acha?",
+    "titulo": "Mini Aspirador De Pó Portátil Para Carro Sem Fio 120W Recarregável USB",
+    "video": "https://drive.google.com/uc?export=download&id=1A41eVhKvUoTfnRItULskdcZ69PAZEwZW",
+    "video_horizontal": ""
   },
   {
-    "slug": "adesivo-uber-99-kit-2-unidades",
-    "titulo": "Adesivo Uber e 99 Kit 2 Unidades Motorista de Aplicativo 9x9cm",
-    "foto": "https://down-br.img.susercontent.com/file/br-11134207-820lj-msh7f0f5vll23e",
-    "video": "https://drive.google.com/uc?export=download&id=1VHGpdAaXUsuvvvcAN4qz65SY_hzT3he5",
-    "video_horizontal": "",
     "criado_em": "2026-12-22T11:54:48.945-03:00",
+    "foto": "https://down-br.img.susercontent.com/file/br-11134207-820lj-msh7f0f5vll23e",
     "produtos": [
       {
-        "nome": "Adesivo Uber e 99 Kit 2 Unidades Motorista de Aplicativo 9x9cm",
+        "cores": [],
         "link": "https://s.shopee.com.br/2LamZwtUGW",
-        "cores": []
+        "nome": "Adesivo Uber e 99 Kit 2 Unidades Motorista de Aplicativo 9x9cm"
       }
     ],
-    "texto": "Motorista de app: Uber, 99 ou os dois no vidro?"
+    "slug": "adesivo-uber-99-kit-2-unidades",
+    "texto": "Motorista de app: Uber, 99 ou os dois no vidro?",
+    "titulo": "Adesivo Uber e 99 Kit 2 Unidades Motorista de Aplicativo 9x9cm",
+    "video": "https://drive.google.com/uc?export=download&id=1VHGpdAaXUsuvvvcAN4qz65SY_hzT3he5",
+    "video_horizontal": ""
   },
   {
-    "slug": "stickers-cartela-com-29-adesivos-para-ca",
-    "titulo": "Stickers Cartela com 29 Adesivos para Carro e Som Automotivo Tuning",
-    "foto": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mavqdizautfzc5",
-    "video": "https://drive.google.com/uc?export=download&id=1lEGucryInpZ1haHom9SuX4IdfHUVElJ6",
-    "video_horizontal": "",
     "criado_em": "2026-12-22T11:53:24.178-03:00",
+    "foto": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mavqdizautfzc5",
     "produtos": [
       {
-        "nome": "Stickers Cartela com 29 Adesivos para Carro e Som Automotivo Tuning",
+        "cores": [],
         "link": "https://s.shopee.com.br/6AnV8zJEv3",
-        "cores": []
+        "nome": "Stickers Cartela com 29 Adesivos para Carro e Som Automotivo Tuning"
       }
     ],
-    "texto": "Qual desses 29 adesivos você colaria primeiro?"
+    "slug": "stickers-cartela-com-29-adesivos-para-ca",
+    "texto": "Qual desses 29 adesivos você colaria primeiro?",
+    "titulo": "Stickers Cartela com 29 Adesivos para Carro e Som Automotivo Tuning",
+    "video": "https://drive.google.com/uc?export=download&id=1lEGucryInpZ1haHom9SuX4IdfHUVElJ6",
+    "video_horizontal": ""
   },
   {
-    "slug": "carpete-com-resina-automotivo-forração-c",
-    "titulo": "Carpete Com Resina Automotivo Forração Caixa de Som Carro 2m",
-    "foto": "https://down-br.img.susercontent.com/file/sg-11134201-824g0-me4l8yfnt7usc6",
-    "video": "https://drive.google.com/uc?export=download&id=1NkqUJIragacqAvM-aYcrkAD_Q9XbI9ig",
-    "video_horizontal": "",
     "criado_em": "2026-12-22T11:50:48.589-03:00",
+    "foto": "https://down-br.img.susercontent.com/file/sg-11134201-824g0-me4l8yfnt7usc6",
     "produtos": [
       {
-        "nome": "Carpete Com Resina Automotivo Forração Caixa de Som Carro 2m",
-        "link": "https://s.shopee.com.br/9V3x76p1HO",
         "cores": [
           "preto",
           "grafite",
           "cinza"
-        ]
+        ],
+        "link": "https://s.shopee.com.br/9V3x76p1HO",
+        "nome": "Carpete Com Resina Automotivo Forração Caixa de Som Carro 2m"
       }
     ],
-    "texto": "Preto, grafite ou cinza: qual combina mais com seu som?"
+    "slug": "carpete-com-resina-automotivo-forração-c",
+    "texto": "Preto, grafite ou cinza: qual combina mais com seu som?",
+    "titulo": "Carpete Com Resina Automotivo Forração Caixa de Som Carro 2m",
+    "video": "https://drive.google.com/uc?export=download&id=1NkqUJIragacqAvM-aYcrkAD_Q9XbI9ig",
+    "video_horizontal": ""
   },
   {
-    "slug": "cheirinho-para-carro-árabe-aromatizante",
-    "titulo": "Cheirinho para Carro Árabe Aromatizante Automotivo 10ml",
-    "foto": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mbngm86l31s1ac",
-    "video": "https://drive.google.com/uc?export=download&id=1_K7okk4bHsLXpR4PreyNUY7k1VyIi5Ph",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1asYNZ007UkUrSU1SDV4LQgfJRgNmo2UZ",
     "criado_em": "2026-12-21T17:56:30-03:00",
+    "foto": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mbngm86l31s1ac",
     "produtos": [
       {
-        "nome": "Cheirinho para Carro Árabe Aromatizante Automotivo 10ml",
+        "cores": [],
         "link": "https://s.shopee.com.br/6q3Bw9nFiO",
-        "cores": []
+        "nome": "Cheirinho para Carro Árabe Aromatizante Automotivo 10ml"
       }
     ],
+    "slug": "cheirinho-para-carro-árabe-aromatizante",
     "texto": "",
+    "titulo": "Cheirinho para Carro Árabe Aromatizante Automotivo 10ml",
+    "video": "https://drive.google.com/uc?export=download&id=1_K7okk4bHsLXpR4PreyNUY7k1VyIi5Ph",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1asYNZ007UkUrSU1SDV4LQgfJRgNmo2UZ",
     "video_preview": "https://drive.google.com/file/d/1_K7okk4bHsLXpR4PreyNUY7k1VyIi5Ph/view"
   },
   {
-    "slug": "kit-2-peças-suporte-para-copo-bebidas-un",
-    "titulo": "Kit 2 Peças Suporte Para Copo Bebidas Universal Automotivo Carro Ajustável Preto",
-    "foto": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mbnwrw7tvo2v79",
-    "video": "https://drive.google.com/uc?export=download&id=1o3wKWXcrZVwVCaJ1yKPPg7uJeOmj-M3d",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1HqIQdi4NkhQT94oZX_yQ5it-2zGYW7D4",
     "criado_em": "2026-12-21T17:56:30-03:00",
+    "foto": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mbnwrw7tvo2v79",
     "produtos": [
       {
-        "nome": "Kit 2 Peças Suporte Para Copo Bebidas Universal Automotivo Carro Ajustável Preto",
+        "cores": [],
         "link": "https://s.shopee.com.br/6L6vLHEkKr",
-        "cores": []
+        "nome": "Kit 2 Peças Suporte Para Copo Bebidas Universal Automotivo Carro Ajustável Preto"
       }
     ],
+    "slug": "kit-2-peças-suporte-para-copo-bebidas-un",
     "texto": "",
+    "titulo": "Kit 2 Peças Suporte Para Copo Bebidas Universal Automotivo Carro Ajustável Preto",
+    "video": "https://drive.google.com/uc?export=download&id=1o3wKWXcrZVwVCaJ1yKPPg7uJeOmj-M3d",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1HqIQdi4NkhQT94oZX_yQ5it-2zGYW7D4",
     "video_preview": "https://drive.google.com/file/d/1o3wKWXcrZVwVCaJ1yKPPg7uJeOmj-M3d/view"
   },
   {
-    "slug": "aspirador-de-pó-soprador-portatil-48v-ba",
-    "titulo": "Aspirador De Pó Soprador Portatil 48v Bateria 3000mah Automotivo Turbo Sem Fio",
-    "foto": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mcmk1kq4z7jv0d",
-    "video": "https://drive.google.com/uc?export=download&id=1oSIWm1JdkTTVl57nDYelSBikcVMpdBrc",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1y1k_VNqC89S8xuipqmOJD8bQjYPjbX4Q",
     "criado_em": "2026-12-21T17:56:30-03:00",
+    "foto": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mcmk1kq4z7jv0d",
     "produtos": [
       {
-        "nome": "Aspirador De Pó Soprador Portatil 48v Bateria 3000mah Automotivo Turbo Sem Fio",
+        "cores": [],
         "link": "https://s.shopee.com.br/3qPaMjRS5h",
-        "cores": []
+        "nome": "Aspirador De Pó Soprador Portatil 48v Bateria 3000mah Automotivo Turbo Sem Fio"
       }
     ],
+    "slug": "aspirador-de-pó-soprador-portatil-48v-ba",
     "texto": "",
+    "titulo": "Aspirador De Pó Soprador Portatil 48v Bateria 3000mah Automotivo Turbo Sem Fio",
+    "video": "https://drive.google.com/uc?export=download&id=1oSIWm1JdkTTVl57nDYelSBikcVMpdBrc",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1y1k_VNqC89S8xuipqmOJD8bQjYPjbX4Q",
     "video_preview": "https://drive.google.com/file/d/1oSIWm1JdkTTVl57nDYelSBikcVMpdBrc/view"
   },
   {
-    "slug": "aroma-para-carro-vonixx-odorizador-aroma",
-    "titulo": "Aroma para Carro Vonixx Odorizador Aromatizante Automotivo Longa Duração",
-    "foto": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mk1fc26j8kchfc",
-    "video": "https://drive.google.com/uc?export=download&id=1C8WQwl59viUkSr00q1DKjIgZe-Bjis9y",
-    "video_horizontal": "https://drive.google.com/uc?export=download&id=1mpAE-2CkNvMtXbykHycoFD7KwfaMaZQq",
     "criado_em": "2026-12-21T17:56:30-03:00",
+    "foto": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mk1fc26j8kchfc",
     "produtos": [
       {
-        "nome": "Aroma para Carro Vonixx Odorizador Aromatizante Automotivo Longa Duração",
+        "cores": [],
         "link": "https://s.shopee.com.br/gSYarwBGj",
-        "cores": []
+        "nome": "Aroma para Carro Vonixx Odorizador Aromatizante Automotivo Longa Duração"
       }
     ],
+    "slug": "aroma-para-carro-vonixx-odorizador-aroma",
     "texto": "",
+    "titulo": "Aroma para Carro Vonixx Odorizador Aromatizante Automotivo Longa Duração",
+    "video": "https://drive.google.com/uc?export=download&id=1C8WQwl59viUkSr00q1DKjIgZe-Bjis9y",
+    "video_horizontal": "https://drive.google.com/uc?export=download&id=1mpAE-2CkNvMtXbykHycoFD7KwfaMaZQq",
     "video_preview": "https://drive.google.com/file/d/1C8WQwl59viUkSr00q1DKjIgZe-Bjis9y/view"
   }
 ]
